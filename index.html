@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מבחן מדעים - כיתה ז'</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔬 מבחן מדעים - כיתה ז'</h1>
+            <h2>הרכב האוויר</h2>
+            <div class="progress-info">
+                <span>שאלה <span id="currentQuestion">1</span> מתוך 30</span>
+            </div>
+        </header>
+
+        <main id="quizSection">
+            <div class="question-container">
+                <div class="question-number" id="questionNumber">שאלה 1</div>
+                <div class="question-text" id="questionText"></div>
+                
+                <div class="answers-container" id="answersContainer"></div>
+                
+                <button id="nextBtn" class="btn btn-primary">השאלה הבאה</button>
+            </div>
+        </main>
+
+        <div id="resultsSection" class="results-section hidden">
+            <div class="results-container">
+                <h2>תוצאות המבחן</h2>
+                <div class="score-display">
+                    <div class="score-circle">
+                        <span id="finalScore" class="score-number">0</span>
+                        <span class="score-total">/ 100</span>
+                    </div>
+                </div>
+                <div class="score-message" id="scoreMessage"></div>
+                <div class="score-details">
+                    <p>תשובות נכונות: <span id="correctCount">0</span> מתוך 30</p>
+                    <p>תשובות שגויות: <span id="wrongCount">0</span></p>
+                </div>
+                <button id="retryBtn" class="btn btn-primary">נסה שוב</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>בהצלחה במבחן! 🌟</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
